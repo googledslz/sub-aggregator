@@ -1,5 +1,5 @@
-vless://bc28780a-98a3-409f-9343-70bf2260f31e@api.ferrin.uk:443?mode=stream-one&path=%2Ffi&security=tls&alpn=h2&encryption=none&insecure=0&host=bc28780a.ferrin.uk&fp=firefox&type=xhttp&allowInsecure=0&sni=bc28780a.ferrin.uk#IranV31
 vless://bc28780a-98a3-409f-9343-70bf2260f31e@api.ferrin.uk:443?encryption=none&security=tls&sni=bc28780a.ferrin.uk&fp=firefox&alpn=h2&type=xhttp&path=%2Ffi&mode=stream-one#IranV31
+vless://bc28780a-98a3-409f-9343-70bf2260f31e@api.ferrin.uk:443?mode=stream-one&path=%2Ffi&security=tls&alpn=h2&encryption=none&insecure=0&host=bc28780a.ferrin.uk&fp=firefox&type=xhttp&allowInsecure=0&sni=bc28780a.ferrin.uk#IranV31
 vless://01031a63-071e-4f08-be37-1cfd2ff60f4c@209.248.46.191:8443?security=reality&type=tcp&sni=www.python.org&flow=xtls-rprx-vision&fp=chrome&pbk=NM9noyeTi5SKN77e51syM3p7FzovacWP_qUwlKqfKTw&sid=a26069da#IranV31
 vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.0.1:443?alpn=http%2F1.1&fp=firefox&host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws#IranV31
 vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.70.228:443?host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws#IranV31
